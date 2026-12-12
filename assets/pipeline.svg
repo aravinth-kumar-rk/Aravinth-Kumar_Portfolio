@@ -1,0 +1,50 @@
+<svg width="900" height="156" viewBox="0 0 900 156" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .pulse {
+      stroke-dasharray: 16 38;
+      animation: flowPulse 1.3s linear infinite;
+    }
+    .p2 { animation-delay: 0.35s; }
+    .p3 { animation-delay: 0.70s; }
+    @keyframes flowPulse {
+      from { stroke-dashoffset: 54; }
+      to   { stroke-dashoffset: 0; }
+    }
+  </style>
+
+  <rect x="0.5" y="0.5" width="899" height="155" rx="6" fill="#111111" stroke="#2A2A2A"/>
+
+  <text x="450" y="34" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">
+    ENGINEERING PIPELINE  //  DATA TO PRODUCTION
+  </text>
+
+  <!-- Base Connector Tracks -->
+  <line x1="209" y1="88" x2="263" y2="88" stroke="#2A2A2A" stroke-width="3"/>
+  <line x1="423" y1="88" x2="477" y2="88" stroke="#2A2A2A" stroke-width="3"/>
+  <line x1="637" y1="88" x2="691" y2="88" stroke="#2A2A2A" stroke-width="3"/>
+
+  <!-- Animated Glowing Pulses -->
+  <line class="pulse"    x1="209" y1="88" x2="263" y2="88" stroke="#4285F4" stroke-width="3" stroke-linecap="round"/>
+  <line class="pulse p2" x1="423" y1="88" x2="477" y2="88" stroke="#EA4335" stroke-width="3" stroke-linecap="round"/>
+  <line class="pulse p3" x1="637" y1="88" x2="691" y2="88" stroke="#FBBC05" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Node 01: Google Blue -->
+  <rect x="49" y="58" width="160" height="60" rx="5" fill="#4285F4"/>
+  <text x="129" y="83" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="800">01. AI &amp; DATA</text>
+  <text x="129" y="102" text-anchor="middle" fill="#E8F0FE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">Python • ML • SQL</text>
+
+  <!-- Node 02: Google Red -->
+  <rect x="263" y="58" width="160" height="60" rx="5" fill="#EA4335"/>
+  <text x="343" y="83" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="800">02. CORE CS</text>
+  <text x="343" y="102" text-anchor="middle" fill="#FCE8E6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">DSA • Algorithms</text>
+
+  <!-- Node 03: Google Yellow -->
+  <rect x="477" y="58" width="160" height="60" rx="5" fill="#FBBC05"/>
+  <text x="557" y="83" text-anchor="middle" fill="#111111" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="800">03. APP UI</text>
+  <text x="557" y="102" text-anchor="middle" fill="#202124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">Flutter • Dart</text>
+
+  <!-- Node 04: Google Green -->
+  <rect x="691" y="58" width="160" height="60" rx="5" fill="#34A853"/>
+  <text x="771" y="83" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="800">04. CLOUD</text>
+  <text x="771" y="102" text-anchor="middle" fill="#E6F4EA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">NPTEL • Git • Ship</text>
+</svg>
